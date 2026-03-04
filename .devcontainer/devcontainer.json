@@ -1,0 +1,8 @@
+{
+  "name": "AgenticAI - Python",
+  "image": "mcr.microsoft.com/devcontainers/python:0-3.11",
+  "forwardPorts": [8000, 8001],
+  "postCreateCommand": "python -m pip install --upgrade pip && pip install -r requirements.txt",
+  "remoteUser": "vscode",
+  "extensions": ["ms-python.python"]
+}
